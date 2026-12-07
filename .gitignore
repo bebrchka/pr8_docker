@@ -1,0 +1,19 @@
+app/api/node_modules/
+app/frontend/node_modules/
+.env
+prometheus/data/
+grafana/data/
+_report-captures/
+
+# Local environments, caches and secrets
+.venv/
+**/.venv/
+**/__pycache__/
+*.py[cod]
+.env.*
+!.env.example
+node_modules/
+*.log
+.DS_Store
+~$*
+*.tmp

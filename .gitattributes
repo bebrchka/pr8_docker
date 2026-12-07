@@ -1,0 +1,14 @@
+* text=auto
+*.py text eol=lf
+*.mjs text eol=lf
+*.js text eol=lf
+*.vue text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.json text eol=lf
+*.docx binary
+*.png binary
+*.ico binary
+
+# Preserve the original exports exactly, including their generated line endings.
+locust/results/* -text
